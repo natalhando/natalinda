@@ -77,24 +77,25 @@ function AboutMe() {
       <AboutMeLayout>
         <Greeting>Hey you</Greeting>
         <Text>
-          I'm a writer and belly dancer, and I'm passionate
-          about art, music, cats and seeing the world. I work a day job as
-          product engineer at{" "}
+          I'm a writer and belly dancer, and I'm passionate about art, music,
+          cats and seeing the world. I work a day job as software engineer at{" "}
           <Anchor
-            href="https://carta.com/"
+            href="https://www.mindbodyonline.com/"
             target="_blank"
             rel="noopener noreferrer"
           >
-            Carta
+            Mindbody
           </Anchor>
           .
         </Text>
         <Text>
           I'm a multilingual computer scientist, born, raised & based in Brazil,
-          and I share a home with the prettiest cats in the world, Aurora and Toph.
+          and I share a home with the prettiest cats in the world, Aurora and
+          Toph.
         </Text>
         <Text>
-          Feel free to check my <StyledLink to="/resume">resume</StyledLink>, and{" "}
+          Feel free to check my <StyledLink to="/resume">resume</StyledLink>,
+          and{" "}
           <Anchor href="mailto:natalia_psilva@outlook.com">
             connect with me
           </Anchor>
